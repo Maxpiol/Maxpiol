@@ -75,8 +75,7 @@ class HairstyleResponse(BaseModel):
     face_analysis: str
 
 
-# Services data
-// Services data with icons
+# Services data with icons
 SERVICES = [
     {
         "id": "1",
