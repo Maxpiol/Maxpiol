@@ -73,6 +73,54 @@
   color: white;
 }
 
+.service-icon-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 24px;
+  position: relative;
+  border: 2px solid rgba(0, 245, 255, 0.3);
+}
+
+.service-icon-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.service-icon-img:hover img {
+  transform: scale(1.1);
+}
+
+.icon-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0, 245, 255, 0.2), rgba(123, 97, 255, 0.2));
+  opacity: 0.5;
+  transition: opacity 0.3s ease;
+}
+
+.service-icon-img:hover .icon-overlay {
+  opacity: 0.3;
+}
+
+.service-icon-small {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 16px;
+  border: 1px solid rgba(0, 245, 255, 0.2);
+}
+
+.service-icon-small img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .service-name {
   font-size: 28px;
   font-weight: 600;
