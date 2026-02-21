@@ -34,6 +34,7 @@ class Service(BaseModel):
     description: str
     duration: str
     is_hero: bool = False
+    icon_url: str = ""
 
 class BookingCreate(BaseModel):
     customer_name: str
@@ -75,83 +76,95 @@ class HairstyleResponse(BaseModel):
 
 
 # Services data
+// Services data with icons
 SERVICES = [
     {
         "id": "1",
         "name": "Unisex Haircuts",
         "description": "Precision cuts tailored to your style and face shape",
         "duration": "45-60 min",
-        "is_hero": True
+        "is_hero": True,
+        "icon_url": "https://images.pexels.com/photos/3998413/pexels-photo-3998413.jpeg"
     },
     {
         "id": "2",
         "name": "Premium Facials",
         "description": "Luxurious facial treatments for glowing skin",
         "duration": "60-75 min",
-        "is_hero": True
+        "is_hero": True,
+        "icon_url": "https://images.pexels.com/photos/374071/pexels-photo-374071.jpeg"
     },
     {
         "id": "3",
         "name": "Beard Sculpting",
         "description": "Expert beard trimming and shaping",
         "duration": "30-45 min",
-        "is_hero": False
+        "is_hero": False,
+        "icon_url": "https://images.pexels.com/photos/2881253/pexels-photo-2881253.jpeg"
     },
     {
         "id": "4",
         "name": "Hair Styling",
         "description": "Professional styling for any occasion",
         "duration": "30-45 min",
-        "is_hero": False
+        "is_hero": False,
+        "icon_url": "https://images.pexels.com/photos/3993308/pexels-photo-3993308.jpeg"
     },
     {
         "id": "5",
         "name": "Hair Coloring",
         "description": "Expert color treatments and highlights",
         "duration": "90-120 min",
-        "is_hero": False
+        "is_hero": False,
+        "icon_url": "https://images.pexels.com/photos/853427/pexels-photo-853427.jpeg"
     },
     {
         "id": "6",
         "name": "Keratin Treatment",
         "description": "Smooth, frizz-free hair transformation",
         "duration": "120-150 min",
-        "is_hero": False
+        "is_hero": False,
+        "icon_url": "https://images.pexels.com/photos/9898741/pexels-photo-9898741.jpeg"
     },
     {
         "id": "7",
         "name": "Hair Spa",
         "description": "Deep conditioning and relaxation therapy",
         "duration": "60-75 min",
-        "is_hero": False
+        "is_hero": False,
+        "icon_url": "https://images.pexels.com/photos/374071/pexels-photo-374071.jpeg"
     },
     {
         "id": "8",
         "name": "Groom Makeup",
         "description": "Professional grooming for special occasions",
         "duration": "45-60 min",
-        "is_hero": False
+        "is_hero": False,
+        "icon_url": "https://images.pexels.com/photos/212236/pexels-photo-212236.jpeg"
     },
     {
         "id": "9",
         "name": "Bridal Styling",
         "description": "Complete bridal hair and makeup packages",
         "duration": "120-180 min",
-        "is_hero": False
+        "is_hero": False,
+        "icon_url": "https://images.pexels.com/photos/19879694/pexels-photo-19879694.jpeg"
     },
     {
         "id": "10",
         "name": "Kids Haircuts",
         "description": "Gentle, fun haircuts for children",
         "duration": "30 min",
-        "is_hero": False
+        "is_hero": False,
+        "icon_url": "https://images.unsplash.com/photo-1621605815971-fbc98d665033"
     },
     {
         "id": "11",
         "name": "Scalp Treatments",
         "description": "Specialized treatments for scalp health",
         "duration": "45-60 min",
-        "is_hero": False
+        "is_hero": False,
+        "icon_url": "https://images.pexels.com/photos/9898741/pexels-photo-9898741.jpeg"
     }
 ]
 
