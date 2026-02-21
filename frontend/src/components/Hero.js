@@ -86,7 +86,7 @@ const Hero = () => {
         <div className="hero-right">
           <div className="image-container">
             <img 
-              src="https://customer-assets.emergentagent.com/job_mohin-elite-cut/artifacts/w6q20lcx_image.png" 
+              src="https://customer-assets.emergentagant.com/job_mohin-elite-cut/artifacts/svite9bk_WhatsApp%20Image%202026-02-21%20at%201.21.52%20PM.jpeg" 
               alt="Mohin Khan - Professional Hairstylist" 
               className="hero-image"
             />
