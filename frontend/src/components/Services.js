@@ -55,8 +55,9 @@ const Services = () => {
               onClick={() => handleServiceClick(service)}
             >
               <div className="card-glow" />
-              <div className="service-icon">
-                <Sparkles size={32} />
+              <div className="service-icon-img">
+                <img src={service.icon_url} alt={service.name} />
+                <div className="icon-overlay" />
               </div>
               <h3 className="service-name">{service.name}</h3>
               <p className="service-description">{service.description}</p>
@@ -83,6 +84,9 @@ const Services = () => {
               style={{ animationDelay: `${(index + heroServices.length) * 0.05}s` }}
               onClick={() => handleServiceClick(service)}
             >
+              <div className="service-icon-small">
+                <img src={service.icon_url} alt={service.name} />
+              </div>
               <h4 className="service-name">{service.name}</h4>
               <p className="service-description">{service.description}</p>
               <div className="service-meta">
